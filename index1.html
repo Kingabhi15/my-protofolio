@@ -1,0 +1,448 @@
+\<\!DOCTYPE html\>  
+\<html lang="en"\>  
+\<head\>  
+ \<meta charset="UTF-8" /\>  
+ \<meta name="viewport" content="width=device-width, initial-scale=1.0" /\>  
+ \<title\>Y Abhishek — Creator, Educator \&amp; Student\</title\>  
+ \<style\>  
+ :root {  
+ --bg: \#0f172a;  
+ --surface: \#1e293b;  
+ --surface-hover: \#26354d;  
+ --text: \#f1f5f9;  
+ --muted: \#94a3b8;  
+ --accent: \#38bdf8;  
+ --accent-dark: \#0284c7;  
+ --border: rgba(148, 163, 184, 0.18);  
+ --radius: 14px;  
+ --max-w: 1040px;  
+ }  
+  
+ \* {  
+ box-sizing: border-box;  
+ margin: 0;  
+ padding: 0;  
+ }  
+  
+ html {  
+ scroll-behavior: smooth;  
+ }  
+  
+ body {  
+ font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;  
+ background: var(--bg);  
+ color: var(--text);  
+ line-height: 1.65;  
+ -webkit-font-smoothing: antialiased;  
+ }  
+  
+ a {  
+ color: var(--accent);  
+ text-decoration: none;  
+ }  
+  
+ a:hover {  
+ text-decoration: underline;  
+ }  
+  
+ header {  
+ position: sticky;  
+ top: 0;  
+ z-index: 20;  
+ background: rgba(15, 23, 42, 0.88);  
+ backdrop-filter: blur(10px);  
+ border-bottom: 1px solid var(--border);  
+ }  
+  
+ .nav-wrap {  
+ max-width: var(--max-w);  
+ margin: 0 auto;  
+ padding: 1rem 1.25rem;  
+ display: flex;  
+ align-items: center;  
+ justify-content: space-between;  
+ gap: 1rem;  
+ flex-wrap: wrap;  
+ }  
+  
+ .brand {  
+ font-weight: 700;  
+ font-size: 1.05rem;  
+ color: var(--text);  
+ letter-spacing: 0.02em;  
+ }  
+  
+ .brand span {  
+ color: var(--accent);  
+ }  
+  
+ nav {  
+ display: flex;  
+ gap: 1.1rem;  
+ flex-wrap: wrap;  
+ font-size: 0.92rem;  
+ }  
+  
+ nav a {  
+ color: var(--muted);  
+ font-weight: 500;  
+ }  
+  
+ nav a:hover {  
+ color: var(--text);  
+ text-decoration: none;  
+ }  
+  
+ main {  
+ max-width: var(--max-w);  
+ margin: 0 auto;  
+ padding: 0 1.25rem 4rem;  
+ }  
+  
+ section {  
+ padding: 4.5rem 0 1rem;  
+ }  
+  
+ .hero {  
+ padding: 5.5rem 0 3rem;  
+ display: flex;  
+ flex-direction: column;  
+ gap: 1.25rem;  
+ }  
+  
+ .eyebrow {  
+ display: inline-block;  
+ width: fit-content;  
+ padding: 0.3rem 0.75rem;  
+ border-radius: 999px;  
+ background: rgba(56, 189, 248, 0.14);  
+ color: var(--accent);  
+ font-size: 0.82rem;  
+ font-weight: 600;  
+ letter-spacing: 0.04em;  
+ text-transform: uppercase;  
+ }  
+  
+ h1 {  
+ font-size: clamp(2.1rem, 5vw, 3.35rem);  
+ line-height: 1.15;  
+ letter-spacing: -0.02em;  
+ }  
+  
+ .hero p {  
+ max-width: 640px;  
+ color: var(--muted);  
+ font-size: 1.08rem;  
+ }  
+  
+ .cta-row {  
+ display: flex;  
+ gap: 0.85rem;  
+ flex-wrap: wrap;  
+ margin-top: 0.5rem;  
+ }  
+  
+ .btn {  
+ display: inline-flex;  
+ align-items: center;  
+ justify-content: center;  
+ padding: 0.75rem 1.35rem;  
+ border-radius: 10px;  
+ font-weight: 600;  
+ font-size: 0.95rem;  
+ transition: background 0.18s ease, transform 0.18s ease;  
+ }  
+  
+ .btn-primary {  
+ background: var(--accent);  
+ color: \#082f49;  
+ }  
+  
+ .btn-primary:hover {  
+ background: \#7dd3fc;  
+ text-decoration: none;  
+ transform: translateY(-1px);  
+ }  
+  
+ .btn-secondary {  
+ background: var(--surface);  
+ color: var(--text);  
+ border: 1px solid var(--border);  
+ }  
+  
+ .btn-secondary:hover {  
+ background: var(--surface-hover);  
+ text-decoration: none;  
+ transform: translateY(-1px);  
+ }  
+  
+ h2 {  
+ font-size: 1.7rem;  
+ margin-bottom: 1.25rem;  
+ letter-spacing: -0.01em;  
+ display: flex;  
+ align-items: center;  
+ gap: 0.6rem;  
+ }  
+  
+ h2::before {  
+ content: "";  
+ width: 6px;  
+ height: 1.35rem;  
+ border-radius: 3px;  
+ background: var(--accent);  
+ display: inline-block;  
+ }  
+  
+ .grid {  
+ display: grid;  
+ grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));  
+ gap: 1.1rem;  
+ }  
+  
+ .card {  
+ background: var(--surface);  
+ border: 1px solid var(--border);  
+ border-radius: var(--radius);  
+ padding: 1.35rem;  
+ }  
+  
+ .card h3 {  
+ font-size: 1.08rem;  
+ margin-bottom: 0.35rem;  
+ color: var(--text);  
+ }  
+  
+ .meta {  
+ color: var(--accent);  
+ font-size: 0.86rem;  
+ font-weight: 600;  
+ margin-bottom: 0.55rem;  
+ }  
+  
+ .card p {  
+ color: var(--muted);  
+ font-size: 0.95rem;  
+ }  
+  
+ .pill-list {  
+ display: flex;  
+ flex-wrap: wrap;  
+ gap: 0.55rem;  
+ list-style: none;  
+ margin-top: 0.75rem;  
+ }  
+  
+ .pill {  
+ background: rgba(148, 163, 184, 0.12);  
+ border: 1px solid var(--border);  
+ color: var(--text);  
+ padding: 0.35rem 0.8rem;  
+ border-radius: 999px;  
+ font-size: 0.88rem;  
+ }  
+  
+ .contact-list {  
+ list-style: none;  
+ display: grid;  
+ gap: 0.75rem;  
+ }  
+  
+ .contact-list li {  
+ color: var(--muted);  
+ font-size: 0.98rem;  
+ }  
+  
+ .contact-list strong {  
+ color: var(--text);  
+ margin-right: 0.35rem;  
+ }  
+  
+ footer {  
+ border-top: 1px solid var(--border);  
+ text-align: center;  
+ color: var(--muted);  
+ font-size: 0.88rem;  
+ padding: 2rem 1.25rem;  
+ }  
+  
+ @media (max-width: 600px) {  
+ .hero {  
+ padding-top: 3.5rem;  
+ }  
+ section {  
+ padding-top: 3.25rem;  
+ }  
+ }  
+ \</style\>  
+\</head\>  
+\<body\>  
+ \<header\>  
+ \<div class="nav-wrap"\>  
+ \<a class="brand" href="\#top"\>Y Abhishek \<span\>· abhi.create15\</span\>\</a\>  
+ \<nav aria-label="Primary navigation"\>  
+ \<a href="\#about"\>About\</a\>  
+ \<a href="\#experience"\>Experience\</a\>  
+ \<a href="\#education"\>Education\</a\>  
+ \<a href="\#projects"\>Projects \&amp; Skills\</a\>  
+ \<a href="\#contact"\>Contact\</a\>  
+ \</nav\>  
+ \</div\>  
+ \</header\>  
+  
+ \<main id="top"\>  
+ \<section class="hero"\>  
+ \<span class="eyebrow"\>Ballari, Karnataka\</span\>  
+ \<h1\>Y Abhishek — Creator, Educator \&amp; Student\</h1\>  
+ \<p\>  
+ Energetic computer applications student, educator, and short-form video creator  
+ (\<strong\>abhi.create15\</strong\>) based in Ballari, Karnataka. Focused on practical  
+ tech education, AI video workflows, and clear communication.  
+ \</p\>  
+ \<div class="cta-row"\>  
+ \<a class="btn btn-primary" href="\#projects"\>View Projects\</a\>  
+ \<a class="btn btn-secondary" href="\#contact"\>Contact Me\</a\>  
+ \</div\>  
+ \</section\>  
+  
+ \<section id="about"\>  
+ \<h2\>About Me\</h2\>  
+ \<div class="grid"\>  
+ \<div class="card"\>  
+ \<h3\>Profile\</h3\>  
+ \<p\>  
+ Pursuing a degree at Saraladevi Degree College (VSKUB), Ballari.  
+ Passionate about teaching computer fundamentals, creating engaging  
+ short-form educational content, and learning modern software tools.  
+ \</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Core Strengths\</h3\>  
+ \<ul class="pill-list"\>  
+ \<li class="pill"\>Energetic \&amp; Hard Working\</li\>  
+ \<li class="pill"\>Team Player\</li\>  
+ \<li class="pill"\>Strong Communication\</li\>  
+ \</ul\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Languages\</h3\>  
+ \<ul class="pill-list"\>  
+ \<li class="pill"\>Kannada\</li\>  
+ \<li class="pill"\>English\</li\>  
+ \<li class="pill"\>Hindi\</li\>  
+ \<li class="pill"\>Telugu\</li\>  
+ \</ul\>  
+ \</div\>  
+ \</div\>  
+ \</section\>  
+  
+ \<section id="experience"\>  
+ \<h2\>Work Experience\</h2\>  
+ \<div class="grid"\>  
+ \<div class="card"\>  
+ \<h3\>Senior Sales Executive\</h3\>  
+ \<div class="meta"\>Lenskart · 1 yr\</div\>  
+ \<p\>Led customer consultations, drove eyewear sales, and supported store targets.\</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Sales Executive\</h3\>  
+ \<div class="meta"\>Raghavendra General Store · 1 yr 6 mo\</div\>  
+ \<p\>Customer service, sales support, and day-to-day store operations.\</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Computer Teacher\</h3\>  
+ \<div class="meta"\>Indian Computer Education Institution · 1 yr\</div\>  
+ \<p\>Taught foundational computer skills and guided students through practical exercises.\</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Editor\</h3\>  
+ \<div class="meta"\>Bellary Photo Studio · 1 yr\</div\>  
+ \<p\>Handled photo editing, studio media workflows, and client deliverables.\</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Accountant\</h3\>  
+ \<div class="meta"\>Raghavendra Auto Electrical \&amp; Parimala Service · 11 mo\</div\>  
+ \<p\>Maintained accounts, billing records, and routine bookkeeping.\</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Salesman\</h3\>  
+ \<div class="meta"\>Sun Grand Company · 6 mo\</div\>  
+ \<p\>Assisted customers with product inquiries and supported sales targets.\</p\>  
+ \</div\>  
+ \</div\>  
+ \</section\>  
+  
+ \<section id="education"\>  
+ \<h2\>Education\</h2\>  
+ \<div class="grid"\>  
+ \<div class="card"\>  
+ \<h3\>Degree (2nd Year Pursuing)\</h3\>  
+ \<div class="meta"\>Saraladevi Degree College, VSKUB Ballari\</div\>  
+ \<p\>Building strong foundations in computer applications and problem solving.\</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>PUC (52%, 2023)\</h3\>  
+ \<div class="meta"\>Wardlaw PU College, Ballari\</div\>  
+ \<p\>Completed pre-university education.\</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>10th / SSLC (75%, 2021)\</h3\>  
+ \<div class="meta"\>J.S.S Vidya Peetada High School\</div\>  
+ \<p\>Completed secondary school education with distinction.\</p\>  
+ \</div\>  
+ \</div\>  
+ \</section\>  
+  
+ \<section id="projects"\>  
+ \<h2\>Projects \&amp; Skills\</h2\>  
+ \<div class="grid"\>  
+ \<div class="card"\>  
+ \<h3\>Abhi Creates 15 (abhi.create15)\</h3\>  
+ \<div class="meta"\>Short-Form Content \&amp; AI Video\</div\>  
+ \<p\>  
+ Creator of AI-generated shorts, 3D animations, and fast-paced educational  
+ coding reels designed for YouTube Shorts and Instagram Reels.  
+ \</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Learn Java with Abhi\</h3\>  
+ \<div class="meta"\>Educational Coding Series\</div\>  
+ \<p\>  
+ Beginner-friendly multi-episode vertical video series covering Java  
+ fundamentals, console output, variables, and conditional statements.  
+ \</p\>  
+ \</div\>  
+ \<div class="card"\>  
+ \<h3\>Technical Skills\</h3\>  
+ \<ul class="pill-list"\>  
+ \<li class="pill"\>Java\</li\>  
+ \<li class="pill"\>C++\</li\>  
+ \<li class="pill"\>Basic Linux\</li\>  
+ \<li class="pill"\>Photo \&amp; Video Editing\</li\>  
+ \<li class="pill"\>AI Video Workflows\</li\>  
+ \</ul\>  
+ \</div\>  
+ \</div\>  
+ \</section\>  
+  
+ \<section id="contact"\>  
+ \<h2\>Contact\</h2\>  
+ \<div class="card"\>  
+ \<p style="margin-bottom: 1rem;"\>  
+ Interested in collaborating, teaching opportunities, or creative video projects?  
+ Reach out using the details below.  
+ \</p\>  
+ \<ul class="contact-list"\>  
+ \<li\>\<strong\>Email:\</strong\> \<a href="mailto:abhishekabhishek5403@gmail.com"\>abhishekabhishek5403@gmail.com\</a\>\</li\>  
+ \<li\>\<strong\>Phone:\</strong\> \<a href="tel:8123029832"\>8123029832\</a\>\</li\>  
+ \<li\>\<strong\>Location:\</strong\> Ballari, Karnataka\</li\>  
+ \</ul\>  
+ \</div\>  
+ \</section\>  
+ \</main\>  
+  
+ \<footer\>  
+ \&copy; 2026 Y Abhishek (abhi.create15) · Built with HTML \&amp; CSS  
+ \</footer\>  
+\</body\>  
+\</html\>
